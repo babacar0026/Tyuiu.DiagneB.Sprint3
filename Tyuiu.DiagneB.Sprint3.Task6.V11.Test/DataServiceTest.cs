@@ -1,3 +1,8 @@
+using System;
+using System.IO;
+using System.Globalization;
+using System.Text;
+using System.Text.RegularExpressions;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Tyuiu.DiagneB.Sprint3.Task6.V11.Lib;
 
@@ -7,13 +12,11 @@ namespace Tyuiu.DiagneB.Sprint3.Task6.V11.Test
     public class DataServiceTest
     {
         [TestMethod]
-        public void ValidGetSumTheDivisors()
+        public void ValidDataServiceTest()
         {
             DataService ds = new DataService();
-            int startValue = 10;
-            int stopValue = 19;
-            int res = ds.GetSumTheDivisors(startValue, stopValue);
-            Assert.AreEqual(9, res);
+
+            Assert.AreEqual(9, ds.GetSumTheDivisors(10, 19));
         }
     }
 }
